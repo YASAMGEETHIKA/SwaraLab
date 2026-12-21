@@ -1,0 +1,6 @@
+{
+  "name": "SwaraLab — Real-Time Vocal Coaching & DAVA-Pro Analyzer",
+  "description": "Real-time vocal performance analyzer, stem separator, raaga/rhythm/tempo/latency mistake detector, and AI vocal coach extending the DAVA deep learning framework.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
